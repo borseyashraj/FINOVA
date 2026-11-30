@@ -1,0 +1,4 @@
+project_id = "finova"
+
+[functions.ai-accountant]
+verify_jwt = true
